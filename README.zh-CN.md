@@ -71,24 +71,27 @@
 
 <h2 align="left">📦 我的主要项目:</h2>
 <p align="center">
+  <a href="https://github.com/LiteLoaderCC/LiteloaderCC"><img src="https://commit-craft.wjz-p.workers.dev/api/repo/LiteLoaderCC/LiteloaderCC.svg" alt="LiteloaderCC" width="49%" /></a>
   <a href="https://github.com/WJZ-P/sona"><img src="https://commit-craft.wjz-p.workers.dev/api/repo/WJZ-P/sona.svg" alt="sona" width="49%" /></a>
+</p>
+<p align="center">
   <a href="https://github.com/WJZ-P/gemini-skill"><img src="https://commit-craft.wjz-p.workers.dev/api/repo/WJZ-P/gemini-skill.svg" alt="gemini-skill" width="49%" /></a>
   <a href="https://github.com/WJZ-P/CommitCraft"><img src="https://commit-craft.wjz-p.workers.dev/api/repo/WJZ-P/CommitCraft.svg" alt="CommitCraft" width="49%" /></a>
+</p>
+<p align="center">
   <a href="https://github.com/WJZ-P/TFT-Hextech-Helper"><img src="https://commit-craft.wjz-p.workers.dev/api/repo/WJZ-P/TFT-Hextech-Helper.svg" alt="TFT-Hextech-Helper" width="49%" /></a>
-</p>
-<p align="center">
   <a href="https://github.com/WJZ-P/LiteLoaderQQNT-Grab-RedBag"><img src="https://commit-craft.wjz-p.workers.dev/api/repo/WJZ-P/LiteLoaderQQNT-Grab-RedBag.svg" alt="LiteLoaderQQNT-Grab-RedBag" width="49%" /></a>
+</p>
+<p align="center">
   <a href="https://github.com/WJZ-P/NekoCrypt"><img src="https://commit-craft.wjz-p.workers.dev/api/repo/WJZ-P/NekoCrypt.svg" alt="NekoCrypt" width="49%" /></a>
-</p>
-<p align="center">
   <a href="https://github.com/WJZ-P/LiteLoaderQQNT-Change-Summary"><img src="https://commit-craft.wjz-p.workers.dev/api/repo/WJZ-P/LiteLoaderQQNT-Change-Summary.svg" alt="LiteLoaderQQNT-Change-Summary" width="49%" /></a>
+</p>
+<p align="center">
   <a href="https://github.com/WJZ-P/LiteLoaderQQNT-Echo-Message"><img src="https://commit-craft.wjz-p.workers.dev/api/repo/WJZ-P/LiteLoaderQQNT-Echo-Message.svg" alt="LiteLoaderQQNT-Echo-Message" width="49%" /></a>
-</p>
-<p align="center">
   <a href="https://github.com/WJZ-P/LiteLoaderQQNT-Encrypt-Chat"><img src="https://commit-craft.wjz-p.workers.dev/api/repo/WJZ-P/LiteLoaderQQNT-Encrypt-Chat.svg" alt="LiteLoaderQQNT-Encrypt-Chat" width="49%" /></a>
-  <a href="https://github.com/WJZ-P/LiteLoaderQQNT-Stick-Emoji"><img src="https://commit-craft.wjz-p.workers.dev/api/repo/WJZ-P/LiteLoaderQQNT-Stick-Emoji.svg" alt="LiteLoaderQQNT-Stick-Emoji" width="49%" /></a>
 </p>
 <p align="center">
+  <a href="https://github.com/WJZ-P/LiteLoaderQQNT-Stick-Emoji"><img src="https://commit-craft.wjz-p.workers.dev/api/repo/WJZ-P/LiteLoaderQQNT-Stick-Emoji.svg" alt="LiteLoaderQQNT-Stick-Emoji" width="49%" /></a>
   <a href="https://github.com/WJZ-P/Better-Health-Indicator"><img src="https://commit-craft.wjz-p.workers.dev/api/repo/WJZ-P/Better-Health-Indicator.svg" alt="Better-Health-Indicator" width="49%" /></a>
 </p>
 
